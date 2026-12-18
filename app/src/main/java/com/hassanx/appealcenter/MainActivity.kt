@@ -187,7 +187,7 @@ class MainActivity : Activity() {
             setHintTextColor(Color.GRAY)
             setTextColor(white)
             textSize = 15f
-            singleLine = true
+            isSingleLine = true
             inputType = InputType.TYPE_CLASS_TEXT
             setPadding(dp(12), dp(8), dp(12), dp(8))
             setBackgroundColor(cardColor)
